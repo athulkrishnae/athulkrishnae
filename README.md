@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Athul Krishna
 
-<!--
-**athulkrishnae/athulkrishnae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔐 Cybersecurity Enthusiast | Ethical Hacker | Learner
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!  
+I'm passionate about cybersecurity, ethical hacking, and exploring how systems work — and how to secure them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+- 🎯 Focused on **Cybersecurity & Penetration Testing**
+- 🧠 Learning **Web Application Security & Network Security**
+- 🛠️ Practicing on **CTF Challenges & Labs**
+- 📚 Constantly improving my skills in **ethical hacking**
+
+---
+
+## 🧰 Tools & Technologies
+- 🐧 Kali Linux  
+- 🕷️ Burp Suite  
+- 🌐 Nmap  
+- 💣 Metasploit  
+- 📡 Wireshark  
+- 🐍 Python | 🖥️ Bash  
+
+---
+
+## 📂 What You'll Find Here
+- 🔓 Penetration Testing Scripts  
+- 🧪 Vulnerability Analysis Projects  
+- 🧩 CTF Writeups & Challenges  
+- 🔐 Security Tools & Experiments  
+
+---
+
+## 📈 Currently Learning
+- Web Exploitation (XSS, SQLi, CSRF)
+- Privilege Escalation
+- Network Penetration Testing
+- Automation in Security
+
+---
+
+## 🤝 Connect With Me
+- Email:athulkrishnam8@gmail.com 
+- LinkedIn:
